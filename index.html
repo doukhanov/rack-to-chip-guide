@@ -608,6 +608,18 @@ a.hs.pin:hover,a.hs.pin:focus-visible{background:#16202B;border-color:#fff}
 .labshot .fem-photo{display:block;max-width:850px}
 .labshot .fem-mark{width:32px;height:32px;font-size:17px}
 .labshot .fem-key{font-size:14px!important}
+.opx-pairing{max-width:620px;margin:22px 0;padding:18px;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+.opx-pairing h3{margin:0 0 8px}
+.opx-pairing p{font-size:14px;line-height:1.55;margin:0 0 12px}
+.opx-pairing svg{display:block;width:100%;height:auto}
+.opx-pairing svg text{font-family:var(--f-body);fill:var(--ink)}
+.opx-pairing .pair-label{font-size:18px;font-weight:600}
+.opx-pairing .pair-stage{font-size:16px}
+.opx-pairing .pair-heading{font-size:13px;fill:var(--muted)}
+.opx-pairing .pair-port{fill:var(--bg);stroke:var(--rule);stroke-width:1.5}
+.opx-pairing .pair-chain{fill:var(--surface);stroke:var(--rule);stroke-width:1.5}
+.opx-pairing figcaption{font-size:13px;margin-top:8px}
+.opx-pairing .pair-settings{font-size:13px;margin:10px 0 0}
 .simple-flow svg{width:100%;height:auto;display:block}
 .example-chip-label{position:absolute;left:38.4%;top:41%;width:8.5%;height:2.5%;background:#e1dada;color:#111;font:clamp(6px,.85vw,12px)/1.2 var(--f-body);white-space:nowrap;display:flex;align-items:center;z-index:1;pointer-events:none}
 .final-artifact{display:block;width:100%;height:650px;border:0;background:var(--surface)}
@@ -927,6 +939,42 @@ a.hs.pin:hover,a.hs.pin:focus-visible{background:#16202B;border-color:#fff}
 <p class="sub">The OPX sends timed pulses, supplies tuning voltages and records the returning signal. FEMs are the plug-in cards that connect it to the experiment.</p>
 <button aria-expanded="false" class="fold-btn" type="button">Open: how the OPX works</button>
 <div class="fold-body"><figure class="labshot"><span class="phbox fem-photo"><img alt="Lab OPX1000: MW-FEMs in slots 1 and 8; LF-FEM in slot 4. Other slots have blank covers." class="ph" loading="lazy" src="rack_to_chip_media/lab-opx.jpg"/><span class="fem-mark" style="left:11%;top:44%">1</span><span class="fem-mark" style="left:41%;top:44%">4</span><span class="fem-mark" style="left:82%;top:44%">8</span></span><p class="fem-key"><b>FEM = front-end module:</b> a plug-in input/output card.<br/><b>1 &amp; 8 · MW-FEM</b> — send and receive microwaves.<br/><b>4 · LF-FEM</b> — makes DC voltages and low-frequency pulses.</p><figcaption>The modules in the lab’s OPX1000. MW = microwave; LF = low frequency.</figcaption></figure>
+<figure class="opx-pairing" id="opx-readout-pairing" aria-labelledby="opx-pairing-title">
+<h3 id="opx-pairing-title">MW-FEM readout: the X pattern</h3>
+<p>Crosstalk means an unwanted signal leaking between channels. For the clearest readout signal, Quantum Machines recommends these crossed output/input pairs on the <b>same MW-FEM</b>.</p>
+<svg viewBox="0 0 540 280" role="img" aria-labelledby="opx-pairing-svg-title opx-pairing-svg-desc">
+<title id="opx-pairing-svg-title">MW-FEM readout pairs: Out 1 to In 2; Out 8 to In 1</title>
+<desc id="opx-pairing-svg-desc">Two separate readout paths form an X. Out 1 sends a pulse through the chip and return amplifiers to In 2. Out 8 sends a pulse through the chip and return amplifiers to In 1. These are port numbers on one microwave FEM, not chassis slot numbers. The crossing is not an electrical junction or a direct loopback cable.</desc>
+<defs>
+<marker id="opx-pair-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--gold)"/></marker>
+<marker id="opx-pair-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--t-still)"/></marker>
+</defs>
+<g text-anchor="middle">
+<text class="pair-heading" x="54" y="23">SEND</text>
+<text class="pair-heading" x="202" y="23">THROUGH EXPERIMENT</text>
+<text class="pair-heading" x="486" y="23">RECEIVE</text>
+</g>
+<path d="M100,78 H278 L440,224" fill="none" stroke="var(--gold)" stroke-width="3" marker-end="url(#opx-pair-gold)"/>
+<path d="M100,224 H278 L440,78" fill="none" stroke="var(--surface)" stroke-width="10"/>
+<path d="M100,224 H278 L440,78" fill="none" stroke="var(--t-still)" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#opx-pair-blue)"/>
+<rect class="pair-port" x="8" y="52" width="92" height="52" rx="6"/>
+<rect class="pair-port" x="8" y="198" width="92" height="52" rx="6"/>
+<rect class="pair-port" x="440" y="52" width="92" height="52" rx="6"/>
+<rect class="pair-port" x="440" y="198" width="92" height="52" rx="6"/>
+<rect class="pair-chain" x="126" y="46" width="152" height="64" rx="6"/>
+<rect class="pair-chain" x="126" y="192" width="152" height="64" rx="6"/>
+<g class="pair-label" text-anchor="middle">
+<text x="54" y="84">Out 1</text><text x="54" y="230">Out 8</text>
+<text x="486" y="84">In 1</text><text x="486" y="230">In 2</text>
+</g>
+<g class="pair-stage" text-anchor="middle">
+<text x="202" y="73">Chip +</text><text x="202" y="95">amplifiers</text>
+<text x="202" y="219">Chip +</text><text x="202" y="241">amplifiers</text>
+</g>
+</svg>
+<figcaption>Port numbers within one microwave FEM. The X shows which return input to use; the cables do not need to physically cross. This recommendation is for the MW-FEM.</figcaption>
+<p class="pair-settings">Using both inputs? Keep their downconverter frequencies at least <b>10 MHz apart</b>. <a href="https://docs.quantum-machines.co/latest/docs/Guides/opx1000_fems/#optimized-readout" target="_blank" rel="noopener noreferrer">QM wiring recommendation ↗</a></p>
+</figure>
 <figure>
 <div class="dgbox">
 <svg aria-label="The OPX in one picture. On the PC, a Python script holds the program, written in the pulse language QUA, and the configuration (the description of the hardware), and uploads them to the OPX1000. Inside the OPX1000 the pulse processor runs the program. On the microwave card (MW-FEM), the play path multiplies the pulse shape (the envelope) by a tone at the IF (intermediate frequency), shifts it up by the LO (local oscillator, a fixed high frequency) and turns the numbers into a voltage with a DAC (digital-to-analogue converter), which goes to an output port that feeds the fridge's drive and readout input line. The returning readout signal enters an input port, is turned into numbers by an ADC (analogue-to-digital converter), shifted down by the LO, demodulated at the IF (the wanted frequency is picked out) and added up with integration weights into two numbers, I and Q (together they give the strength and phase of the returning wave), which go back to the pulse processor. The low-frequency card (LF-FEM) makes a steady voltage (the DC offset) with fast flux pulses added on top, on an output that feeds the flux line, the wire that tunes a qubit's frequency. Saved values go to the OPX's server, which averages them, and from there back to the PC as results." class="dg" role="img" viewBox="0 0 900 470">
