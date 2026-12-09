@@ -27,4 +27,4 @@ The HTML is the editable source. Images, diagrams and controls work locally. Fon
 
 Photo credits, original sources and licenses appear beside the images. Lab photos are identified separately from manufacturer or example photos. Retain these credits when making changes; third-party images keep their individual licenses.
 
-Current edition: revision 8, 9 December 2026.
+Current edition: revision 9, 9 December 2026.

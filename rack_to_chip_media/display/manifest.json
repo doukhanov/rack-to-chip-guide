@@ -1,0 +1,775 @@
+{
+  "encoding": "cwebp 1.6.0, quality 84, method 6; resized proportionally, no cropping or retouching. Original files and their rights/credits are unchanged.",
+  "images": [
+    {
+      "source": "rack_to_chip_media/attenuator.jpg",
+      "display": "rack_to_chip_media/display/attenuator.webp",
+      "source_sha256": "5182839fea856c4ad502d9a740f428c9f8b3b1ea498f135dc4e1f8b6cf7b7aed",
+      "source_bytes": 85610,
+      "display_bytes": 80942,
+      "display_dimensions": [
+        816,
+        645
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/bnc.jpg",
+      "display": "rack_to_chip_media/display/bnc.webp",
+      "source_sha256": "781a2bc85e2256b3eac5dbc516738f46a962fb5143e29a015550922e75f276e2",
+      "source_bytes": 34777,
+      "display_bytes": 19252,
+      "display_dimensions": [
+        900,
+        675
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/chip.jpg",
+      "display": "rack_to_chip_media/display/chip.webp",
+      "source_sha256": "cb7a9efcb373ba8b13c210f2b36bad91b3a97c31ca1791a9350fef0956507b4b",
+      "source_bytes": 62304,
+      "display_bytes": 31254,
+      "display_dimensions": [
+        900,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/coax-xsec.jpg",
+      "display": "rack_to_chip_media/display/coax-xsec.webp",
+      "source_sha256": "446d020116b732748c5c216c164452e9897ce8a1d7cb76874e08d7f1041fe403",
+      "source_bytes": 75023,
+      "display_bytes": 42436,
+      "display_dimensions": [
+        900,
+        597
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/coupler.jpg",
+      "display": "rack_to_chip_media/display/coupler.webp",
+      "source_sha256": "dc9c8c921567129b1b97b4987fb82e1740ebbfb49c4845c2a2c6ae335fd6391a",
+      "source_bytes": 60066,
+      "display_bytes": 43886,
+      "display_dimensions": [
+        800,
+        432
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/fridge-labeled.jpg",
+      "display": "rack_to_chip_media/display/fridge-labeled.webp",
+      "source_sha256": "7eb272378ca493f349b9c667ddf8bc8c6abb362a0aa17a51a703f57492e13cbf",
+      "source_bytes": 85070,
+      "display_bytes": 59410,
+      "display_dimensions": [
+        900,
+        689
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/indium.jpg",
+      "display": "rack_to_chip_media/display/indium.webp",
+      "source_sha256": "8f8216ef4e319f6bedbb21f26368f5968a4554f71f8aacf3756e4f857d79a92d",
+      "source_bytes": 64617,
+      "display_bytes": 36536,
+      "display_dimensions": [
+        900,
+        675
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-anapico.jpg",
+      "display": "rack_to_chip_media/display/lab-anapico.webp",
+      "source_sha256": "17651ad1223703e5df0d7217faee72d62a5b47e343c0a9336f8c70e2f25316e1",
+      "source_bytes": 56602,
+      "display_bytes": 41118,
+      "display_dimensions": [
+        1100,
+        239
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-bilt.jpg",
+      "display": "rack_to_chip_media/display/lab-bilt.webp",
+      "source_sha256": "8db299c059a0b42a2bb7424865efe71cf66684375abb9f8f1179e3e02343639c",
+      "source_bytes": 157863,
+      "display_bytes": 110146,
+      "display_dimensions": [
+        1000,
+        789
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-breakout.jpg",
+      "display": "rack_to_chip_media/display/lab-breakout.webp",
+      "source_sha256": "ae443847b272aa995de89cc3f8e101255d85c69d6bc142073f83e38253623dc1",
+      "source_bytes": 94804,
+      "display_bytes": 77698,
+      "display_dimensions": [
+        1000,
+        369
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-cables-thermal-strap.jpg",
+      "display": "rack_to_chip_media/display/lab-cables-thermal-strap.webp",
+      "source_sha256": "cfdc2014638a9c8d95fc8857bb7ff0c14781e7e92c8ff727737b49f4c115c8d0",
+      "source_bytes": 954396,
+      "display_bytes": 224564,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-circulators.jpg",
+      "display": "rack_to_chip_media/display/lab-circulators.webp",
+      "source_sha256": "1e5f194a23d5fa2d8b50045fd2a8c278fca9c3812a38372af3b4b62c606255ab",
+      "source_bytes": 2056127,
+      "display_bytes": 409352,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-connector-panel.jpg",
+      "display": "rack_to_chip_media/display/lab-connector-panel.webp",
+      "source_sha256": "cb11f865784c00bf758a5ab04493e5023803694a2d81bdfe92ef7785dae557cf",
+      "source_bytes": 1757199,
+      "display_bytes": 340902,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-dilution-unit.jpg",
+      "display": "rack_to_chip_media/display/lab-dilution-unit.webp",
+      "source_sha256": "821dedab685d8d01d6b8923c8954b89a087d6a6b3c9a6dcb1ffc7f20fa317dc6",
+      "source_bytes": 1307961,
+      "display_bytes": 339896,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-fridge-open.jpg",
+      "display": "rack_to_chip_media/display/lab-fridge-open.webp",
+      "source_sha256": "b20e2ee68aa04cfb2e45726cfc678d9b019431bc47744ffd004a7415604d8cd5",
+      "source_bytes": 1196876,
+      "display_bytes": 291426,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-fridge.jpg",
+      "display": "rack_to_chip_media/display/lab-fridge.webp",
+      "source_sha256": "ac0ff35ede9ab2079c7514118228e43fa24e8190d343255acb8271da5aa4cc3f",
+      "source_bytes": 210172,
+      "display_bytes": 165172,
+      "display_dimensions": [
+        899,
+        1000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-ghs-panel.png",
+      "display": "rack_to_chip_media/display/lab-ghs-panel.webp",
+      "source_sha256": "e64178c9972f0cbc17151c94eca964343362e45d97b0ef2fb175e7dd2ba9631e",
+      "source_bytes": 17068573,
+      "display_bytes": 243216,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-low-pass-filters.jpg",
+      "display": "rack_to_chip_media/display/lab-low-pass-filters.webp",
+      "source_sha256": "9695d60276de27ea65822acfc2eff0e6310353803ae3bc5e9d3873b727cfa7e3",
+      "source_bytes": 1170438,
+      "display_bytes": 296390,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-opx.jpg",
+      "display": "rack_to_chip_media/display/lab-opx.webp",
+      "source_sha256": "c90664c744cc7a7307ac09aed912d6f66c638f8661dce5d929d3441effc298a0",
+      "source_bytes": 176493,
+      "display_bytes": 145796,
+      "display_dimensions": [
+        1200,
+        582
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-pc.jpg",
+      "display": "rack_to_chip_media/display/lab-pc.webp",
+      "source_sha256": "b8f9a7b4c9a79bebbeebfb8341b1a02753d031b2f9cc2224b7bda3a478c23df3",
+      "source_bytes": 165736,
+      "display_bytes": 123812,
+      "display_dimensions": [
+        1000,
+        839
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-rack.jpg",
+      "display": "rack_to_chip_media/display/lab-rack.webp",
+      "source_sha256": "103d3e8f78a87e5b9a2c17897c7e804a9dd03bf3f284902acf31d79babd80089",
+      "source_bytes": 226137,
+      "display_bytes": 193540,
+      "display_dimensions": [
+        605,
+        1400
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-ref.jpg",
+      "display": "rack_to_chip_media/display/lab-ref.webp",
+      "source_sha256": "8fc46356173cc0ce208a9c145635e092f7c983cfee9de78be42eb2ff25637c7c",
+      "source_bytes": 90916,
+      "display_bytes": 51082,
+      "display_dimensions": [
+        1000,
+        657
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-room.jpg",
+      "display": "rack_to_chip_media/display/lab-room.webp",
+      "source_sha256": "8e44caa16288704d27603b0bd8a31530c6864708d452abd26c2720354b1abd20",
+      "source_bytes": 374779,
+      "display_bytes": 300250,
+      "display_dimensions": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-sample-enclosure.jpg",
+      "display": "rack_to_chip_media/display/lab-sample-enclosure.webp",
+      "source_sha256": "0aec7b5477c353c46c482857593cf98649e63f1ce08d145ea3bf5d901ecd8b0a",
+      "source_bytes": 1070275,
+      "display_bytes": 259214,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-scope.jpg",
+      "display": "rack_to_chip_media/display/lab-scope.webp",
+      "source_sha256": "664818d8f0048c437e4324b64c0bfd2fb76a92b050461fc6979b6ba727d4fa29",
+      "source_bytes": 104140,
+      "display_bytes": 73126,
+      "display_dimensions": [
+        1000,
+        542
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-still-pumping-line.jpg",
+      "display": "rack_to_chip_media/display/lab-still-pumping-line.webp",
+      "source_sha256": "793388c0b3f923c5c0039a9031ad209e169d1c7e2cd7d51d524ed4650c43648d",
+      "source_bytes": 1076400,
+      "display_bytes": 250832,
+      "display_dimensions": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/lab-vna.jpg",
+      "display": "rack_to_chip_media/display/lab-vna.webp",
+      "source_sha256": "fa38de80fc78ee800af831024fd63a761accdabdedebb56da27196b44407dfa8",
+      "source_bytes": 50624,
+      "display_bytes": 41068,
+      "display_dimensions": [
+        1000,
+        214
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/metamaterial.jpg",
+      "display": "rack_to_chip_media/display/metamaterial.webp",
+      "source_sha256": "a07544835faa8c5cbff087f763578df6af8787b6060bd01845f8c74c664120b1",
+      "source_bytes": 162619,
+      "display_bytes": 147096,
+      "display_dimensions": [
+        900,
+        611
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/mixer.jpg",
+      "display": "rack_to_chip_media/display/mixer.webp",
+      "source_sha256": "d3f24aa92d8fdb9a9edd2c33f639d00c36506641f89a6776b0dd92da6c6339d8",
+      "source_bytes": 104997,
+      "display_bytes": 72346,
+      "display_dimensions": [
+        900,
+        752
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/pirani.jpg",
+      "display": "rack_to_chip_media/display/pirani.webp",
+      "source_sha256": "a34deebfe25c016df6190d751f702d4256dcbab3422bb8cc07e1ca250bb9c6ad",
+      "source_bytes": 125874,
+      "display_bytes": 108180,
+      "display_dimensions": [
+        900,
+        599
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/pt-schematic.jpg",
+      "display": "rack_to_chip_media/display/pt-schematic.webp",
+      "source_sha256": "09865b1fee679d3d0322fbfaa3bac3c84d308cc1f6a502450e1ceb3c2b76f684",
+      "source_bytes": 40161,
+      "display_bytes": 25772,
+      "display_dimensions": [
+        900,
+        293
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/sa.jpg",
+      "display": "rack_to_chip_media/display/sa.webp",
+      "source_sha256": "e9e2954306c6a1cb238a66b7c00b953f9ac7b0c950936e9d9c87f194b85e7526",
+      "source_bytes": 107847,
+      "display_bytes": 75026,
+      "display_dimensions": [
+        900,
+        668
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/samplebox.jpg",
+      "display": "rack_to_chip_media/display/samplebox.webp",
+      "source_sha256": "089f36c4ab80239820a6cce4f2d97528dd3635bf2fbb6c1ebc504b8b173762f4",
+      "source_bytes": 159957,
+      "display_bytes": 137170,
+      "display_dimensions": [
+        900,
+        659
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/semirigid.jpg",
+      "display": "rack_to_chip_media/display/semirigid.webp",
+      "source_sha256": "038405a8ac215598c09101016319a402ab34ad953d64ede387c63126c1076ec3",
+      "source_bytes": 39398,
+      "display_bytes": 24220,
+      "display_dimensions": [
+        900,
+        367
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/shield.jpg",
+      "display": "rack_to_chip_media/display/shield.webp",
+      "source_sha256": "cbcb720d57c3b0fadb27950cde4faf8385349a66391d017b9c54cfbbdce6672b",
+      "source_bytes": 53080,
+      "display_bytes": 28634,
+      "display_dimensions": [
+        900,
+        590
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/sma.jpg",
+      "display": "rack_to_chip_media/display/sma.webp",
+      "source_sha256": "d5858a9e1c6392fd86ffc87000894656e64a2ee2bcc8eb367823b4c619e5b83f",
+      "source_bytes": 69951,
+      "display_bytes": 37822,
+      "display_dimensions": [
+        900,
+        675
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/splitter.jpg",
+      "display": "rack_to_chip_media/display/splitter.webp",
+      "source_sha256": "b88cee756230f179891e3989e4ac4f9146ce7acd704ede2b1298394a41b58cd5",
+      "source_bytes": 85184,
+      "display_bytes": 58090,
+      "display_dimensions": [
+        564,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/torque.jpg",
+      "display": "rack_to_chip_media/display/torque.webp",
+      "source_sha256": "d8e808209800d8b3072e3c58b2315a66b3e4faa46abf69a9a5334251425155e0",
+      "source_bytes": 52225,
+      "display_bytes": 19758,
+      "display_dimensions": [
+        900,
+        733
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/turbo.jpg",
+      "display": "rack_to_chip_media/display/turbo.webp",
+      "source_sha256": "f0b43568e6d7cafaad6016a39a4cc25e7702f01fb53a0a557601569ce20bfa5d",
+      "source_bytes": 85749,
+      "display_bytes": 50642,
+      "display_dimensions": [
+        675,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/twisted.jpg",
+      "display": "rack_to_chip_media/display/twisted.webp",
+      "source_sha256": "f9e4d5fee1523b6055175ab31f9bb69aa5e1843116a530f58630a5de96f2ea2e",
+      "source_bytes": 36833,
+      "display_bytes": 22042,
+      "display_dimensions": [
+        700,
+        571
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/wirebond.jpg",
+      "display": "rack_to_chip_media/display/wirebond.webp",
+      "source_sha256": "b98752918dd85103f1871d57fd0c99b5416572bfaec94b9d671a409b5fd05b2c",
+      "source_bytes": 98350,
+      "display_bytes": 88926,
+      "display_dimensions": [
+        612,
+        500
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-airbridge.jpg",
+      "display": "rack_to_chip_media/display/x-airbridge.webp",
+      "source_sha256": "9a9f346ab3dc4502c089dc318b97d8da45ee7b825f64361856fead4554c85454",
+      "source_bytes": 106225,
+      "display_bytes": 71808,
+      "display_dimensions": [
+        900,
+        539
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-awg.jpg",
+      "display": "rack_to_chip_media/display/x-awg.webp",
+      "source_sha256": "c39abc02b91a535e886b19e7cfafb7acd527b68b67235fa1dca87d453afce28d",
+      "source_bytes": 88859,
+      "display_bytes": 65870,
+      "display_dimensions": [
+        900,
+        506
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-compressor.jpg",
+      "display": "rack_to_chip_media/display/x-compressor.webp",
+      "source_sha256": "cc970bad842c6b4e2881087128e96f008ef511993d0c3fc99b7621ae3a0d430f",
+      "source_bytes": 145445,
+      "display_bytes": 110810,
+      "display_dimensions": [
+        798,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-cryo-switch.jpg",
+      "display": "rack_to_chip_media/display/x-cryo-switch.webp",
+      "source_sha256": "392544a215bb6ad66c36a5a6ffdcafb3734af8c5b281b08ec64f25eea74000db",
+      "source_bytes": 28106,
+      "display_bytes": 21146,
+      "display_dimensions": [
+        264,
+        479
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-cu-powder.jpg",
+      "display": "rack_to_chip_media/display/x-cu-powder.webp",
+      "source_sha256": "f15b9a8b564f82c931cc84049fc78b65e1262b2f9e36171d8b4dec3e353ae230",
+      "source_bytes": 38182,
+      "display_bytes": 28916,
+      "display_dimensions": [
+        848,
+        310
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-dc-block.jpg",
+      "display": "rack_to_chip_media/display/x-dc-block.webp",
+      "source_sha256": "bed0760638e86be3cd4cb787927dcb52bd984918ca68394fc030db23d2b22ea6",
+      "source_bytes": 51516,
+      "display_bytes": 28284,
+      "display_dimensions": [
+        900,
+        483
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-eccosorb.jpg",
+      "display": "rack_to_chip_media/display/x-eccosorb.webp",
+      "source_sha256": "e5b88e0c5a390a52d274551395a41fe0292cbff699f01c1656a7c7ffa67c118e",
+      "source_bytes": 48783,
+      "display_bytes": 25598,
+      "display_dimensions": [
+        900,
+        549
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-esd.jpg",
+      "display": "rack_to_chip_media/display/x-esd.webp",
+      "source_sha256": "26975e531e11ab36d394444c8444fb7b79243bd28d1402ae6e2bb831d858b557",
+      "source_bytes": 89308,
+      "display_bytes": 64856,
+      "display_dimensions": [
+        900,
+        785
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-feedline.jpg",
+      "display": "rack_to_chip_media/display/x-feedline.webp",
+      "source_sha256": "aba8aa7c470b9c3424c19484429df3507d44bd4936a24d7e7dfca0f58aa8b7b8",
+      "source_bytes": 34378,
+      "display_bytes": 18326,
+      "display_dimensions": [
+        740,
+        375
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-feedthrough.jpg",
+      "display": "rack_to_chip_media/display/x-feedthrough.webp",
+      "source_sha256": "29f5b90f827c20e949b559e78b1c6646aabf98581027b2aef9d614209ac38b5a",
+      "source_bytes": 40865,
+      "display_bytes": 24504,
+      "display_dimensions": [
+        631,
+        449
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-ferrite.jpg",
+      "display": "rack_to_chip_media/display/x-ferrite.webp",
+      "source_sha256": "049a2b534a72eb341212c47f9b9498678e7a219e90169b43cea5a20277dbe3a5",
+      "source_bytes": 48123,
+      "display_bytes": 25666,
+      "display_dimensions": [
+        900,
+        675
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-flex.jpg",
+      "display": "rack_to_chip_media/display/x-flex.webp",
+      "source_sha256": "aa14608ac3b86fddafc92300dbaec55ac3b2d0a77def9b758cf9bfcedc2899a6",
+      "source_bytes": 93675,
+      "display_bytes": 60502,
+      "display_dimensions": [
+        900,
+        671
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-flow-impedance.jpg",
+      "display": "rack_to_chip_media/display/x-flow-impedance.webp",
+      "source_sha256": "2b911150177df32ae5600236e94936a9bd82874ddec9ce939c3034de6638edad",
+      "source_bytes": 39035,
+      "display_bytes": 29694,
+      "display_dimensions": [
+        547,
+        508
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-hemt.jpg",
+      "display": "rack_to_chip_media/display/x-hemt.webp",
+      "source_sha256": "9cec6b2a8d57cc85e206683f3c42c4a8d2526797fd932c5674d7eb61d1ed4f4f",
+      "source_bytes": 42602,
+      "display_bytes": 20484,
+      "display_dimensions": [
+        900,
+        538
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-jj.jpg",
+      "display": "rack_to_chip_media/display/x-jj.webp",
+      "source_sha256": "4de4a63388edc67397519012817da36fd4f2f2a2ff7fabfc48a3de68c2ca1feb",
+      "source_bytes": 71249,
+      "display_bytes": 36804,
+      "display_dimensions": [
+        581,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-k-connector.jpg",
+      "display": "rack_to_chip_media/display/x-k-connector.webp",
+      "source_sha256": "6375a249eec064e563db8d6c7fdfd98068dc28b18a97dd088e0ca02f823b0b27",
+      "source_bytes": 101552,
+      "display_bytes": 57548,
+      "display_dimensions": [
+        900,
+        788
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-lna.jpg",
+      "display": "rack_to_chip_media/display/x-lna.webp",
+      "source_sha256": "e8aa84eeecf282e609886f3d5a8bc444256148dbe635e961b698abad6b15f1f5",
+      "source_bytes": 68033,
+      "display_bytes": 47520,
+      "display_dimensions": [
+        900,
+        490
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-loom.jpg",
+      "display": "rack_to_chip_media/display/x-loom.webp",
+      "source_sha256": "819fbb64bffb402943977d83c492bf3bb1e25b245375e8d91bbc70ae503eda2b",
+      "source_bytes": 106285,
+      "display_bytes": 73314,
+      "display_dimensions": [
+        622,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-multipin.jpg",
+      "display": "rack_to_chip_media/display/x-multipin.webp",
+      "source_sha256": "eb76970cc3ba69a3104b342b5cfd723124a61f97968089222437270038ca72be",
+      "source_bytes": 84166,
+      "display_bytes": 49184,
+      "display_dimensions": [
+        900,
+        644
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-pulse-tube.jpg",
+      "display": "rack_to_chip_media/display/x-pulse-tube.webp",
+      "source_sha256": "3a1667207def42ba80a2f48ed8a116011414057e4e4d90f2a2cad30c746fbf5f",
+      "source_bytes": 44042,
+      "display_bytes": 25742,
+      "display_dimensions": [
+        900,
+        387
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-resonator.jpg",
+      "display": "rack_to_chip_media/display/x-resonator.webp",
+      "source_sha256": "b577a69dd5cb21b6daa4ac55d6ec1753a41c7a70b4694c83a8835d941958c67a",
+      "source_bytes": 85588,
+      "display_bytes": 66834,
+      "display_dimensions": [
+        900,
+        458
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-rotary-valve.jpg",
+      "display": "rack_to_chip_media/display/x-rotary-valve.webp",
+      "source_sha256": "c02db7587c37fb8474814a8aa814ed792cfcb0a90249c1315ca493966a79fcb4",
+      "source_bytes": 31254,
+      "display_bytes": 18320,
+      "display_dimensions": [
+        429,
+        655
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-scroll.jpg",
+      "display": "rack_to_chip_media/display/x-scroll.webp",
+      "source_sha256": "c817495a535b5d0b42da9ad91a3393b24146c6e188b81bd2776486eae33b9687",
+      "source_bytes": 98459,
+      "display_bytes": 55830,
+      "display_dimensions": [
+        836,
+        900
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-smp.jpg",
+      "display": "rack_to_chip_media/display/x-smp.webp",
+      "source_sha256": "f9b19b14c35cd01bc6fcd6e564d4e37a1f0c22c328c6207a9cfd033f03d8c815",
+      "source_bytes": 95618,
+      "display_bytes": 52222,
+      "display_dimensions": [
+        900,
+        890
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-squid.jpg",
+      "display": "rack_to_chip_media/display/x-squid.webp",
+      "source_sha256": "3b6b3a0b0b900a1c1c05c98eee55216328c8b01c6eb15cce6035f24d315e9746",
+      "source_bytes": 57831,
+      "display_bytes": 40660,
+      "display_dimensions": [
+        388,
+        800
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-termination.jpg",
+      "display": "rack_to_chip_media/display/x-termination.webp",
+      "source_sha256": "b344034c406416af169428291a2ca3e23b385361d4d138ebaf4b4be45eac2fc4",
+      "source_bytes": 26074,
+      "display_bytes": 17152,
+      "display_dimensions": [
+        723,
+        396
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-thermometer.jpg",
+      "display": "rack_to_chip_media/display/x-thermometer.webp",
+      "source_sha256": "4eb18009a489d40c359e939f73e5c7b2884e44be57ccdd95f2463fec46c1ff8e",
+      "source_bytes": 58118,
+      "display_bytes": 33450,
+      "display_dimensions": [
+        880,
+        432
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-transmon.jpg",
+      "display": "rack_to_chip_media/display/x-transmon.webp",
+      "source_sha256": "964d6e6a0424e339b0c84ec7bd5899e01d3518404668393716c3558074fd4abd",
+      "source_bytes": 57526,
+      "display_bytes": 28172,
+      "display_dimensions": [
+        900,
+        487
+      ]
+    },
+    {
+      "source": "rack_to_chip_media/x-twpa.jpg",
+      "display": "rack_to_chip_media/display/x-twpa.webp",
+      "source_sha256": "7233fc58dad6601fdf34fd650e6903e2c46e987819e70c94febb3be3fec8a3fa",
+      "source_bytes": 91163,
+      "display_bytes": 58836,
+      "display_dimensions": [
+        900,
+        676
+      ]
+    }
+  ]
+}

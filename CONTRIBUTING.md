@@ -9,6 +9,7 @@ Small corrections and clearer explanations are welcome. Propose changes through 
 - Keep the existing design, controls, IDs and links. Put longer explanations in expandable details.
 - Update the equipment card, glossary lead and diagram tooltip together when the same description appears in each place.
 - Add photographs in `rack_to_chip_media/`. Keep the source and license with the photo. Label generic examples honestly; do not imply an unconfirmed model is the lab's model.
+- Use lightweight display copies for photos in the page; keep full-size originals behind links. The `rack_to_chip_media/display/manifest.json` file records each display copy and its original. Avoid loading multi-megabyte originals in cards or thumbnails.
 - Keep technical claims linked to a manufacturer or other primary reference.
 
 ## Files and preview
