@@ -38,5 +38,49 @@
     "rights": "Original rights retained; no additional licence asserted.",
     "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
     "annotations": "Only visible or previously confirmed component types are labelled; exact unverified models and cable destinations are not inferred."
+  },
+  {
+    "file": "lab-dilution-unit.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.48 (1).jpeg",
+    "sha256": "821dedab685d8d01d6b8923c8954b89a087d6a6b3c9a6dcb1ffc7f20fa317dc6",
+    "description": "The spiral heat exchanger, stacked step heat exchangers and mixing chamber in the lab fridge.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Hidden circuitry, shield materials, exact models and individual cable destinations are not inferred.",
+    "identification_reference": "https://bluefors.com/stories/how-does-a-dilution-refrigerator-work/",
+    "identification_basis": "Compared external geometry and relative positions with the manufacturer’s numbered photograph of the dilution unit."
+  },
+  {
+    "file": "lab-still-pumping-line.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.48 (3).jpeg",
+    "sha256": "793388c0b3f923c5c0039a9031ad209e169d1c7e2cd7d51d524ed4650c43648d",
+    "description": "The open vacuum flange above the central still pumping line and the Bluefors still vessel.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Hidden circuitry, shield materials, exact models and individual cable destinations are not inferred.",
+    "identification_reference": "https://bluefors.com/stories/how-does-a-dilution-refrigerator-work/",
+    "identification_basis": "Compared external geometry and relative positions with the manufacturer’s numbered photograph of the dilution unit."
+  },
+  {
+    "file": "lab-connector-panel.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.48.jpeg",
+    "sha256": "cb11f865784c00bf758a5ab04493e5023803694a2d81bdfe92ef7785dae557cf",
+    "description": "An SMA connector panel with blue and braided coax cables, bolted to a copper support.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Hidden circuitry, shield materials, exact models and individual cable destinations are not inferred."
+  },
+  {
+    "file": "lab-sample-enclosure.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.48 (4).jpeg",
+    "sha256": "0aec7b5477c353c46c482857593cf98649e63f1ce08d145ea3bf5d901ecd8b0a",
+    "description": "The cylindrical sample enclosure and the nearby connection block labelled q0 to q3.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Hidden circuitry, shield materials, exact models and individual cable destinations are not inferred."
   }
 ]
