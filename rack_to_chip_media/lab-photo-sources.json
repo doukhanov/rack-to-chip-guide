@@ -1,0 +1,42 @@
+[
+  {
+    "file": "lab-fridge-open.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.47 (2).jpeg",
+    "sha256": "b20e2ee68aa04cfb2e45726cfc678d9b019431bc47744ffd004a7415604d8cd5",
+    "description": "The lab dilution refrigerator with its outer covers removed.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Only visible or previously confirmed component types are labelled; exact unverified models and cable destinations are not inferred."
+  },
+  {
+    "file": "lab-cables-thermal-strap.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.47 (1).jpeg",
+    "sha256": "cfdc2014638a9c8d95fc8857bb7ff0c14781e7e92c8ff727737b49f4c115c8d0",
+    "description": "Blue and silver coax cables beside a bare copper thermal strap.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Only visible or previously confirmed component types are labelled; exact unverified models and cable destinations are not inferred."
+  },
+  {
+    "file": "lab-low-pass-filters.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.46.jpeg",
+    "sha256": "9695d60276de27ea65822acfc2eff0e6310353803ae3bc5e9d3873b727cfa7e3",
+    "description": "Two Mini-Circuits VLF-320+ low-pass filters among the fridge cables.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Only visible or previously confirmed component types are labelled; exact unverified models and cable destinations are not inferred."
+  },
+  {
+    "file": "lab-circulators.jpg",
+    "original_filename": "WhatsApp Image 2026-12-09 at 11.18.46 (1).jpeg",
+    "sha256": "1e5f194a23d5fa2d8b50045fd2a8c278fca9c3812a38372af3b4b62c606255ab",
+    "description": "Four gold circulator assemblies connected to the fridge wiring.",
+    "source": "Lab photograph supplied by Daniel for this guide, 9 December 2026",
+    "rights": "Original rights retained; no additional licence asserted.",
+    "display": "Original image bytes preserved. CSS framing and numbered HTML links identify visible components.",
+    "annotations": "Only visible or previously confirmed component types are labelled; exact unverified models and cable destinations are not inferred."
+  }
+]
